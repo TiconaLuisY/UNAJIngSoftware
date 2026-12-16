@@ -25,5 +25,4 @@ eureka:
     service-url:
       defaultZone: ${EUREKA_URI:http://localhost:8761/eureka}
   instance:
-    instance-id: ${spring.application.name}:${spring.application.instance_id:${random.value}}
-
+    instance-id: ${spring.application.name}:${server.port}
